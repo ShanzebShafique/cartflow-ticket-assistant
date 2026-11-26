@@ -1,0 +1,101 @@
+id,ticket,expected_category,split
+T001,"Please cancel order #CF-1041 right away, I accidentally picked the wrong address.",order_cancellation,development
+T002,Can you stop order #CF-1042 before it leaves your warehouse? I no longer need it.,order_cancellation,development
+T003,I placed an order 10 minutes ago (#CF-1043) and want to cancel it immediately.,order_cancellation,development
+T004,Abort my recent order #CF-1044. I found a local store that has it today.,order_cancellation,development
+T005,"Ordered two units by mistake on #CF-1045, please cancel the entire order before dispatch.",order_cancellation,development
+T006,I need to void order #CF-1046; it hasn't shipped yet so please stop fulfillment.,order_cancellation,development
+T007,Cancel order #CF-1047 please! My spouse already bought the exact same gift.,order_cancellation,development
+T008,Stop shipment on #CF-1048 and cancel the purchase if it is still packing.,order_cancellation,development
+T009,"I know you normally issue refunds later, but right now just cancel order #CF-1049 before the courier picks it up.",order_cancellation,eval
+T010,Please pull order #CF-1050 from the dispatch queue—I entered the wrong model number.,order_cancellation,eval
+T011,Tracking for #CF-2011 has been stuck on 'Label Created' for six business days.,shipping_delay,development
+T012,My express parcel #CF-2012 was supposed to arrive yesterday but still shows in transit.,shipping_delay,development
+T013,Why hasn't my package moved from the Lahore hub in 5 days? Order #CF-2013.,shipping_delay,development
+T014,It has been two weeks since I ordered #CF-2014 and the courier link shows no updates.,shipping_delay,development
+T015,Delivery estimate passed three days ago for #CF-2015. Can you check with the carrier?,shipping_delay,development
+T016,My order #CF-2016 is delayed in transit and I need it before Friday.,shipping_delay,development
+T017,The courier tracking says 'Delivery Exception - Delayed' on order #CF-2017.,shipping_delay,development
+T018,Still waiting on #CF-2018; standard shipping said 3-5 days and we are on day 9.,shipping_delay,development
+T019,"I paid extra for 2-day shipping on #CF-2019, yet the parcel has been sitting at the regional depot for 4 days.",shipping_delay,eval
+T020,Where is my box? Order #CF-2020 shipped last week and the tracking bar hasn't budged.,shipping_delay,eval
+T021,"My parcel #CF-3011 arrived sealed, but the extra charging cable I ordered wasn't inside.",missing_item,development
+T022,I ordered three shirts in #CF-3012 and only two were packed in the bag.,missing_item,development
+T023,"The box for #CF-3013 had the blender base, but the lid and manual are completely missing.",missing_item,development
+T024,Half of my grocery bundle #CF-3014 was left out of the delivery box.,missing_item,development
+T025,Received order #CF-3015 today—the free gift and one moisturizer bottle were omitted.,missing_item,development
+T026,"Packing slip for #CF-3016 lists 4 items, yet only 3 items were actually inside the parcel.",missing_item,development
+T027,My sneaker box (#CF-3017) arrived without the spare pair of laces advertised.,missing_item,development
+T028,Only the top half of the desk organizer arrived in shipment #CF-3018.,missing_item,development
+T029,"The outer carton of #CF-3019 was intact and undamaged, but the main smartwatch unit was missing from the case.",missing_item,eval
+T030,"I received part 1 of my 2-item order #CF-3020, and the second item isn't listed on a separate tracking number.",missing_item,eval
+T031,The glass French press in order #CF-4011 arrived cracked down the side.,damaged_item,development
+T032,My shampoo bottle leaked all over the inside of the shipping box (#CF-4012).,damaged_item,development
+T033,The wooden picture frame from #CF-4013 has a snapped corner right out of the packaging.,damaged_item,development
+T034,The headphones in #CF-4014 have a frayed wire and the left earcup is detached.,damaged_item,development
+T035,My hardcover book (#CF-4015) arrived soaked with water stains and bent pages.,damaged_item,development
+T036,The ceramic dinner plate set in #CF-4016 was shattered when I opened the box.,damaged_item,development
+T037,The zipper on the brand-new backpack (#CF-4017) is jammed and broken off the track.,damaged_item,development
+T038,Received a dented metal thermos in order #CF-4018; the lid won't screw on straight.,damaged_item,development
+T039,I don't want a replacement yet—just reporting that the mirror in #CF-4019 arrived smashed in transit.,damaged_item,eval
+T040,The sleeve of the sweater in #CF-4020 has a large tear along the seam straight out of the bag.,damaged_item,eval
+T041,The running shoes from #CF-5011 run small; can I swap them for a size 10?,return_exchange,development
+T042,How do I generate a return shipping label for an unwanted dress from order #CF-5012?,return_exchange,development
+T043,I'd like to exchange the navy blue polo (#CF-5013) for the forest green color instead.,return_exchange,development
+T044,The curtains don't match my room lighting—please start a return for order #CF-5014.,return_exchange,development
+T045,What is your return window for unopened electronics purchased under #CF-5015?,return_exchange,development
+T046,Can I drop off my return parcel (#CF-5016) at a local courier partner without a printer?,return_exchange,development
+T047,I ordered the wrong fit jeans in #CF-5017 and need an exchange for relaxed fit.,return_exchange,development
+T048,Please send return authorization instructions for the unused keyboard in #CF-5018.,return_exchange,development
+T049,"The coat arrived on time and in perfect shape, I just changed my mind and want to send it back (#CF-5019).",return_exchange,eval
+T050,Can I trade the medium hoodie from #CF-5020 for a large without placing a brand-new order?,return_exchange,eval
+T051,My returned parcel was delivered back to your warehouse 8 days ago; when will I get my refund?,refund_status,development
+T052,"You confirmed my refund for #CF-6012 last week, but the money isn't in my bank account yet.",refund_status,development
+T053,How many business days does it take for a PayPal refund to show up after approval?,refund_status,development
+T054,I only received a partial refund for #CF-6014 instead of the full amount promised.,refund_status,development
+T055,Can you share the ARN or transaction reference for my refund on order #CF-6015?,refund_status,development
+T056,It's been 12 days since my return was scanned in—where is my reimbursement for #CF-6016?,refund_status,development
+T057,My statement still doesn't show the credit from cancelled order #CF-6017.,refund_status,development
+T058,Status check on my refund for #CF-6018—the portal says 'Processed' since Monday.,refund_status,development
+T059,"I already shipped the exchange item back last month and opted for money back instead, still waiting on the funds (#CF-6019).",refund_status,eval
+T060,Why was $15 deducted from my refund total on order #CF-6020?,refund_status,eval
+T061,My credit card was billed twice for order #CF-7011 when the checkout screen timed out.,payment_billing,development
+T062,Checkout keeps rejecting my Visa card with 'Gateway Error 402' even though funds are available.,payment_billing,development
+T063,I need a formal VAT tax invoice downloaded for my business purchase #CF-7013.,payment_billing,development
+T064,Why was I charged $12 shipping on #CF-7014 when my cart total was over the free-shipping threshold?,payment_billing,development
+T065,"My Apple Pay transaction failed at checkout, yet a pending charge appeared on my bank app.",payment_billing,development
+T066,Can I switch the payment method on my subscription renewal before tomorrow's billing cycle?,payment_billing,development
+T067,The currency converted to USD instead of EUR at final payment on order #CF-7017.,payment_billing,development
+T068,Duplicate authorization hold appeared on my debit card after trying to pay for #CF-7018.,payment_billing,development
+T069,I haven't even placed the order yet because the payment button spins forever and throws a card decline error.,payment_billing,eval
+T070,Please send an itemized receipt showing the billing address for order #CF-7020.,payment_billing,eval
+T071,I clicked 'Forgot Password' three times and no reset link has arrived in my inbox or spam.,account_login,development
+T072,My account got locked after too many login attempts—how do I unlock it?,account_login,development
+T073,I lost access to my old phone number and cannot pass the two-factor SMS verification.,account_login,development
+T074,How do I update the primary email address registered on my CartFlow profile?,account_login,development
+T075,"Every time I sign in with Google SSO, it creates an empty duplicate profile instead of opening my old account.",account_login,development
+T076,Please permanently delete my account and stored personal data per privacy rules.,account_login,development
+T077,Getting a '403 Session Expired' loop whenever I try to view my saved addresses.,account_login,development
+T078,Can you merge my two customer accounts so all my past orders show under one login?,account_login,development
+T079,I can't check my order status because the sign-in page says 'Invalid credentials' even after resetting my password.,account_login,eval
+T080,My saved default shipping address refuses to save changes when I click update in profile settings.,account_login,eval
+T081,When will the matte black insulated tumbler be back in stock?,product_inquiry,development
+T082,Is the bamboo cutting board dishwasher safe or hand-wash only?,product_inquiry,development
+T083,What are the exact interior dimensions of the 15-inch laptop sleeve?,product_inquiry,development
+T084,Does the wireless charger work with MagSafe cases thicker than 3mm?,product_inquiry,development
+T085,Are your winter wool socks made from 100% merino wool or a synthetic blend?,product_inquiry,development
+T086,"If I am between a medium and large in your denim jacket, should I size up?",product_inquiry,development
+T087,Does the espresso machine come with a 220V plug suitable for UK/EU outlets?,product_inquiry,development
+T088,Is the leather tote bag genuine full-grain leather or vegan PU?,product_inquiry,development
+T089,"Before I buy, can you confirm whether the filter cartridges are compatible with the 2024 pitcher model?",product_inquiry,eval
+T090,Do you plan to release the trail running shoes in wide-fit sizes this season?,product_inquiry,eval
+T091,My WELCOME20 discount code says 'not eligible for items in cart' even though nothing is on sale.,promo_loyalty,development
+T092,"I redeemed 1,000 loyalty points for a $10 voucher, but the code never appeared in my wallet.",promo_loyalty,development
+T093,Why didn't I earn reward points on my $140 purchase last week?,promo_loyalty,development
+T094,"My friend used my referral link to buy, when will my $15 referral credit unlock?",promo_loyalty,development
+T095,I entered a digital gift card number at checkout and it says 'balance zero' even though it's brand new.,promo_loyalty,development
+T096,Can I stack my birthday reward coupon with the seasonal sitewide promotion?,promo_loyalty,development
+T097,My Gold Tier loyalty status reset to Silver prematurely this month.,promo_loyalty,development
+T098,I forgot to apply my 15% promo code before clicking pay—can you apply it retroactively?,promo_loyalty,development
+T099,"The checkout page accepted my gift card code, yet my loyalty tier points disappeared from my dashboard.",promo_loyalty,eval
+T100,How many reward points do I need to unlock free standard shipping on all orders?,promo_loyalty,eval
